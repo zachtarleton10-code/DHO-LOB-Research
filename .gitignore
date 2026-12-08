@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+data/
+*.dbn
+*.dbn.zst
+*.part
+*.parquet
+*.npz
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
